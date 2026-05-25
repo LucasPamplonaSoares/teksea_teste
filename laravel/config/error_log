@@ -1,0 +1,28 @@
+[01-Apr-2026 18:30:36 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/tekseane/public_html/intranet.teksea.net/laravel/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/tekseane/public_html/intranet.teksea.net/laravel/config/services.php on line 18
+[01-Apr-2026 18:30:36 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/tekseane/public_html/intranet.teksea.net/laravel/config/app.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/tekseane/public_html/intranet.teksea.net/laravel/config/app.php on line 19
+[01-Apr-2026 18:30:36 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/tekseane/public_html/intranet.teksea.net/laravel/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/tekseane/public_html/intranet.teksea.net/laravel/config/mail.php on line 16
+[01-Apr-2026 18:30:37 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/tekseane/public_html/intranet.teksea.net/laravel/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/tekseane/public_html/intranet.teksea.net/laravel/config/database.php on line 18
+[01-Apr-2026 18:31:08 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/tekseane/public_html/intranet.teksea.net/laravel/config/broadcasting.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/tekseane/public_html/intranet.teksea.net/laravel/config/broadcasting.php on line 18
+[01-Apr-2026 18:31:09 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/tekseane/public_html/intranet.teksea.net/laravel/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/tekseane/public_html/intranet.teksea.net/laravel/config/queue.php on line 16
+[01-Apr-2026 18:31:09 America/Sao_Paulo] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/tekseane/public_html/intranet.teksea.net/laravel/config/logging.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/tekseane/public_html/intranet.teksea.net/laravel/config/logging.php on line 21

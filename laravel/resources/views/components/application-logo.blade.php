@@ -1,0 +1,1 @@
+<img src="https://imobiliariahoje.com.br/template/assets/img/logo-red.png" alt="Logo da Empresa" class="logo img-fluid">

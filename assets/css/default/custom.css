@@ -1,0 +1,21 @@
+.bg-soft-0{
+  background-color: rgba(241, 85, 108, 0.25)!important;
+}
+.text-0{
+  color: #f1556c!important;
+}
+.bg-soft-1{
+  background-color: rgb(16 255 0 / 36%)!important
+}
+.text-1{
+  color: #00641f!important;
+}
+.bg-soft-2{
+  background-color: rgb(139 139 139 / 36%)!important
+}
+.text-2{
+  color: #4a4a4a!important;
+}
+.alert-danger{
+    width: 100%;
+}
